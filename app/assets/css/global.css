@@ -25,3 +25,17 @@ h1, h2, h3, h4, h5, h6 {
 body {
     font-family: 'Gill Sans', sans-serif;
 }
+
+.h3{
+    font-size: 72px;
+}
+
+@media(max-width: 992px){
+    .h3{
+        font-size: 44px;
+    }
+}
+
+.subtitle{
+    font-size: 24px;
+}
