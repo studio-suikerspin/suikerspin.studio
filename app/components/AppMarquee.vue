@@ -52,7 +52,7 @@ onUnmounted(() => {
                 <div class="marquee-css__dot"></div>
 
                 <div  class="marquee-css__item">
-                    <p class="marquee-css__item-p">October / November</p>
+                    <p class="marquee-css__item-p">Januari / Februari</p>
                 </div>
 
                 <div class="marquee-css__dot"></div>
